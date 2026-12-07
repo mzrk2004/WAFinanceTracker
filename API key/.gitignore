@@ -1,0 +1,19 @@
+# Kredensial & kunci rahasia
+.env
+*.secret
+secrets.*
+
+# Backup data keuangan pribadi (biar data asli tidak sengaja ter-upload)
+*.csv
+*.xlsx
+*.xls
+
+# File sampah sistem operasi (Windows & macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pengaturan editor lokal
+.vscode/
+.idea/
+*.log
