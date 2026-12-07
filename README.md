@@ -103,7 +103,7 @@ Sistem pencatat keuangan pribadi otomatis berbasis **WhatsApp**, **Google Apps S
 ## 📁 Struktur Repositori
 
 ```text
-wa-finance-tracker/
+WAFinanceTracker/
 ├── src/
 │   └── Kode.js           # Logika utama webhook, Gemini AI, & otomatisasi Sheets
 ├── assets/               # Screenshot demo chat WA & spreadsheet (opsional)
