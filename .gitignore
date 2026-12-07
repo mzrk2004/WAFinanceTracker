@@ -17,3 +17,6 @@ desktop.ini
 .vscode/
 .idea/
 *.log
+
+.clasp.json
+.clasprc.json
