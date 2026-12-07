@@ -5,6 +5,7 @@ secrets.*
 
 # Backup data keuangan pribadi (biar data asli tidak sengaja ter-upload)
 *.csv
+!assets/*.csv
 *.xlsx
 *.xls
 

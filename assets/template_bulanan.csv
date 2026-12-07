@@ -1,0 +1,17 @@
+Rincian Keluar,,,,,,Rincian Masuk,,
+Kebutuhan,,,,Pengeluaran,,"=IFERROR(SORT(FILTER(HSTACK(ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!D2:D,Log_WA!E2:E),Log_WA!B2:B=""Pemasukan"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!B2:B=""Pemasukan"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,
+Kebutuhan Rutin,"=IFERROR(SORT(FILTER(HSTACK(Log_WA!D2:D,ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!E2:E),Log_WA!C2:C=""Kebutuhan Rutin"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!C2:C=""Kebutuhan Rutin"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,=SUM(D3:D6),,,,
+,,,,,,,,
+Kebutuhan Mendadak,"=IFERROR(SORT(FILTER(HSTACK(Log_WA!D2:D,ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!E2:E),Log_WA!C2:C=""Kebutuhan Mendadak"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!C2:C=""Kebutuhan Mendadak"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,,,,,
+,,,,,,Total,,=SUM(I2:I5)
+Keinginan,,,,=SUM(D8:D13),,,,
+Makan (+Minum),"=IFERROR(SORT(FILTER(HSTACK(ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!D2:D,Log_WA!E2:E),Log_WA!C2:C=""Makan (+Minum)"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!C2:C=""Makan (+Minum)"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,,,Pemasukan Bulan Ini,,=I6
+,,,,,,Pengeluaran Bulan Ini,,=E17
+Belanja dan Njajan,"=IFERROR(SORT(FILTER(HSTACK(ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!D2:D,Log_WA!E2:E),Log_WA!C2:C=""Belanja dan Njajan"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!C2:C=""Belanja dan Njajan"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,,,Sisa,,=I8-I9
+,,,,,,,,
+Lainnya,"=IFERROR(SORT(FILTER(HSTACK(ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!D2:D,Log_WA!E2:E),Log_WA!C2:C=""Lainnya"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!C2:C=""Lainnya"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,,,,,
+,,,,,,,,
+Pengeluaran Lain; Tidak Tergolong; Pengeluaran Luput,"=IFERROR(SORT(FILTER(HSTACK(ARRAYFORMULA(TEXT(Log_WA!A2:A,""d/m"")),Log_WA!D2:D,Log_WA!E2:E),Log_WA!B2:B=""Pengeluaran Luput"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),FILTER(Log_WA!A2:A,Log_WA!B2:B=""Pengeluaran Luput"",Log_WA!A2:A>=DATE(2026,12,1),Log_WA!A2:A<=DATE(2026,12,31)),TRUE),"""")",,,=SUM(D14:D15),,,,
+,,,,,,,,
+Simpanan,,,,"=SUMIFS(Log_WA!E:E,Log_WA!B:B,""Simpanan"",Log_WA!A:A,"">=""&DATE(2026,12,1),Log_WA!A:A,""<=""&DATE(2026,12,31))",,,,
+Total,,,,=SUM(E3:E16),,,,
